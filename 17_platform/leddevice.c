@@ -119,9 +119,6 @@ static void __exit leddevice_exit(void)
 module_init(leddevice_init);
 module_exit(leddevice_exit);
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("zuozhongkai");
-
-
-
+MODULE_AUTHOR("pyj");
 
 

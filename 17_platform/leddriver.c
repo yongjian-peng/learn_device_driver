@@ -23,12 +23,12 @@
 /***************************************************************
 Copyright © ALIENTEK Co., Ltd. 1998-2029. All rights reserved.
 文件名		: leddriver.c
-作者	  	: 左忠凯
+作者	  	: pyj
 版本	   	: V1.0
 描述	   	: platform驱动
 其他	   	: 无
 论坛 	   	: www.openedv.com
-日志	   	: 初版V1.0 2019/8/13 左忠凯创建
+日志	   	: 初版V1.0 2026/12/14 pyj创建
 ***************************************************************/
 
 #define LEDDEV_CNT		1			/* 设备号长度 	*/
@@ -257,7 +257,7 @@ static void __exit leddriver_exit(void)
 module_init(leddriver_init);
 module_exit(leddriver_exit);
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("zuozhongkai");
+MODULE_AUTHOR("pyj");
 
 
 
