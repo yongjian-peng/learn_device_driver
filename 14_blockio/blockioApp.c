@@ -45,10 +45,10 @@ int main(int argc, char *argv[])
 
 	while (1) {
 		ret = read(fd, &data, sizeof(data));
-		if (ret < 0) {
-
-		} else {
-			if (data)
+		if (ret < 0) {  /* 数据读取错误或者无效 */
+			
+		} else {		/* 数据读取正确 */
+			if (data)	/* 读取到数据 */
 				printf("key value = %#X\r\n", data);
 		}
 	}
